@@ -5,20 +5,30 @@
       "enabled": true,
       "type": "aboutHero",
       "data": {
-        "badge": "Hello",
-        "headingPrefix": "Building",
-        "headingHighlight": "Modern",
-        "headingMid": "Web Experiences",
-        "headingSub": "That Feel Fast, Clean & Reliable",
+        "badge": "About Me",
+        "headingPrefix": "Engineering",
+        "headingHighlight": "Scalable",
+        "headingMid": "Web & AI Systems",
+        "headingSub": "Built for Speed, Precision & Impact",
         "image": "about/about-1.webp",
-        "imageAlt": "About Gokul",
+        "imageAlt": "Gokulnath T — Software Engineer",
+        "experienceNumeric": 2,
+        "experienceSuffix": "+ Years",
         "experienceValue": "2+ Years",
-        "experienceLabel": "Experience",
+        "experienceLabel": "Production Experience",
         "stars": 5,
         "bioLead": "Gokulnath T",
         "bioRole": "Software Engineer · Full-Stack, Enterprise ERP & AI Apps",
-        "bioText": "Software Engineer with 2+ years of experience delivering 30+ production web and enterprise applications across Kaizen Infinities (Madurai) and Cloud Dreams (Coimbatore). Specialized in React.js, Next.js, TypeScript, Node.js, Express.js, PostgreSQL, Prisma ORM, RBAC, IoT integrations, and AI-assisted workflows.",
-        "socialTitle": "Follow Me",
+        "bioText": "Full-Stack Software Engineer with 2+ years of experience delivering 30+ production web, e-commerce, and enterprise ERP/CRM platforms. Specialized in React.js, Next.js, TypeScript, Node.js, PostgreSQL, Prisma ORM, RBAC, IoT, and AI-assisted workflows.",
+        "primaryCta": {
+          "label": "Explore Projects",
+          "to": "/projects"
+        },
+        "secondaryCta": {
+          "label": "View Resume",
+          "href": "/resume.pdf"
+        },
+        "socialTitle": "Connect With Me",
         "marqueeSkills": [
           { "order": 1, "enabled": true, "text": "React.js & Next.js" },
           { "order": 2, "enabled": true, "text": "TypeScript & Node.js" },
@@ -38,20 +48,49 @@
     {
       "order": 2,
       "enabled": true,
-      "type": "whyChooseMain"
+      "type": "aboutTimeline",
+      "data": {
+        "bgHeader": "Journey",
+        "subTitle": "Work Experience",
+        "heading": "Building Real-World & Enterprise Systems",
+        "milestones": [
+          {
+            "order": 1,
+            "enabled": true,
+            "period": "06/2026 – Present",
+            "badge": "Current Role",
+            "title": "Software Developer",
+            "org": "Kaizen Infinities · Madurai",
+            "summary": "Architecting multi-tenant Enterprise ERP, CRM, RBAC authorization, real-time IoT data pipelines, and AI-assisted business workflows.",
+            "tags": ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "RBAC", "IoT"]
+          },
+          {
+            "order": 2,
+            "enabled": true,
+            "period": "08/2024 – 04/2026",
+            "badge": "Full-Stack",
+            "title": "Full Stack Web Developer",
+            "org": "Cloud Dreams · Coimbatore",
+            "summary": "Engineered 30+ high-performing corporate websites, e-commerce storefronts, and custom web applications with interactive motion UI and technical SEO.",
+            "tags": ["React.js", "Node.js", "Express.js", "MongoDB", "GSAP", "SEO"]
+          }
+        ]
+      }
     },
     {
       "order": 3,
       "enabled": true,
       "type": "aboutStats",
       "data": {
-        "bgHeader": "Why Choose Me",
+        "bgHeader": "Impact",
         "heading": "Delivering Reliable, High-Quality Web Solutions",
         "stats": [
           {
             "order": 1,
             "enabled": true,
             "icon": "BsAward",
+            "numericValue": 2,
+            "suffix": "+",
             "value": "2+",
             "label": "Years of Industry Experience",
             "variant": "small"
@@ -60,24 +99,30 @@
             "order": 2,
             "enabled": true,
             "icon": "BsEmojiSmile",
-            "value": "45+",
-            "label": "Happy Clients",
+            "numericValue": 25,
+            "suffix": "+",
+            "value": "25+",
+            "label": "Happy Clients Served",
             "variant": "small"
           },
           {
             "order": 3,
             "enabled": true,
             "icon": "BsCheck2Circle",
-            "value": "45+",
-            "label": "Projects Successfully Completed",
+            "numericValue": 30,
+            "suffix": "+",
+            "value": "30+",
+            "label": "Production Web & Enterprise Projects Completed",
             "variant": "wide"
           },
           {
             "order": 4,
             "enabled": true,
             "icon": "BsPeopleFill",
-            "value": "12+",
-            "label": "Active & Recent Clients",
+            "numericValue": 99,
+            "suffix": "%",
+            "value": "99%",
+            "label": "Performance, Clean Code & Delivery Reliability",
             "variant": "highlight"
           }
         ]

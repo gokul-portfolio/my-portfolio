@@ -48,15 +48,25 @@ const buildOwnerEmailHtml = ({ name, email, phone, service, message, source }) =
   </div>
 `;
 
-const buildVisitorAckHtml = ({ name, service }) => `
+const buildVisitorAckHtml = ({ name, email, phone, service, message }) => `
   <div style="background:#16182e;padding:28px;font-family:Arial,sans-serif;color:#e6e6f0;">
     <div style="max-width:560px;margin:0 auto;background:#1c1e36;border:1px solid rgba(255,255,255,0.12);border-radius:16px;overflow:hidden;">
       <div style="height:4px;background:linear-gradient(90deg,#ff3838,#6366f1);"></div>
       <div style="padding:24px 28px;">
         <h2 style="margin:0 0 10px;color:#ffffff;font-size:20px;">Thanks for reaching out, ${escapeHtml(name)}!</h2>
-        <p style="margin:0 0 14px;color:#cbd5e1;line-height:1.6;font-size:14px;">
+        <p style="margin:0 0 16px;color:#cbd5e1;line-height:1.6;font-size:14px;">
           I have received your enquiry regarding <strong style="color:#ffffff;">${escapeHtml(service || "your project")}</strong> and will get back to you shortly.
         </p>
+        <div style="margin:0 0 18px;padding:14px 16px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);border-radius:12px;">
+          <div style="font-size:11px;color:#94a3b8;margin-bottom:8px;text-transform:uppercase;letter-spacing:0.8px;">Your Submitted Details</div>
+          <table style="width:100%;border-collapse:collapse;font-size:13px;">
+            <tr><td style="padding:4px 0;color:#94a3b8;width:95px;">Name</td><td style="padding:4px 0;color:#ffffff;">${escapeHtml(name)}</td></tr>
+            <tr><td style="padding:4px 0;color:#94a3b8;">Email</td><td style="padding:4px 0;color:#ffffff;">${escapeHtml(email)}</td></tr>
+            <tr><td style="padding:4px 0;color:#94a3b8;">Phone</td><td style="padding:4px 0;color:#ffffff;">${escapeHtml(phone || "Not provided")}</td></tr>
+            <tr><td style="padding:4px 0;color:#94a3b8;">Service</td><td style="padding:4px 0;color:#ffffff;">${escapeHtml(service || "General Enquiry")}</td></tr>
+          </table>
+          <div style="margin-top:10px;padding-top:10px;border-top:1px solid rgba(255,255,255,0.08);color:#e2e8f0;font-size:13px;line-height:1.55;white-space:pre-wrap;">${escapeHtml(message)}</div>
+        </div>
         <p style="margin:0;color:#94a3b8;font-size:13px;">
           Best regards,<br/>
           <strong style="color:#ff3838;">Gokulnath T</strong> · Software Engineer (Full-Stack &amp; AI-Assisted Development)
@@ -113,7 +123,7 @@ export async function POST(request) {
         from: `"${fromName}" <${fromEmail}>`,
         to: email,
         subject: "Thank you for contacting Gokulnath T",
-        html: buildVisitorAckHtml({ name, service }),
+        html: buildVisitorAckHtml({ name, email, phone, service, message }),
       });
     } catch (ackError) {
       console.warn("Visitor confirmation email failed:", ackError?.message);

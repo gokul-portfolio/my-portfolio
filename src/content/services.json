@@ -1,28 +1,35 @@
 {
   "hero": {
     "bgHeader": "Our Services",
-    "heading": "Solutions Designed to Grow Your Business",
+    "heading": "Engineering Digital Products Built to Scale",
     "image": "home/head.png",
-    "imageAlt": "Service Visual",
-    "strategyTitle": "Strategy-Driven Digital Services",
-    "strategyDescription": "We build smart digital solutions using modern technology and user-focused design to drive sustainable growth.",
+    "imageAlt": "Gokulnath T — Engineering Services",
+    "strategyTitle": "Full-Stack, ERP & AI Execution",
+    "strategyDescription": "I architect high-speed React & Next.js interfaces, resilient PostgreSQL backends, and AI-assisted enterprise workflows designed for measurable business growth.",
+    "primaryCta": {
+      "label": "Start a Project"
+    },
+    "secondaryCta": {
+      "label": "View Work",
+      "to": "/projects"
+    },
     "counters": [
-      { "order": 1, "enabled": true, "end": 40, "suffix": "+", "label": "Projects Delivered" },
-      { "order": 2, "enabled": true, "end": 98, "suffix": "%", "label": "Client Satisfaction" }
+      { "order": 1, "enabled": true, "end": 30, "suffix": "+", "label": "Production Projects" },
+      { "order": 2, "enabled": true, "end": 99, "suffix": "%", "label": "Performance Focus" }
     ],
     "marqueeItems": [
-      { "order": 1, "enabled": true, "text": "Website Development" },
-      { "order": 2, "enabled": true, "text": "UI / UX Design" },
-      { "order": 3, "enabled": true, "text": "React Development" },
-      { "order": 4, "enabled": true, "text": "Backend Development" },
-      { "order": 5, "enabled": true, "text": "API Integration" },
-      { "order": 6, "enabled": true, "text": "Performance Optimization" },
-      { "order": 7, "enabled": true, "text": "SEO-Friendly Coding" }
+      { "order": 1, "enabled": true, "text": "Next.js & React.js" },
+      { "order": 2, "enabled": true, "text": "Enterprise ERP & CRM" },
+      { "order": 3, "enabled": true, "text": "PostgreSQL & Prisma" },
+      { "order": 4, "enabled": true, "text": "JWT & RBAC Security" },
+      { "order": 5, "enabled": true, "text": "AI & RAG Workflows" },
+      { "order": 6, "enabled": true, "text": "GSAP & 3D UI Motion" },
+      { "order": 7, "enabled": true, "text": "Technical SEO & Speed" }
     ]
   },
   "accordion": {
-    "bgHeader": "My Services",
-    "subTitle": "Services",
+    "bgHeader": "Capabilities",
+    "subTitle": "What I Build",
     "defaultActiveKey": "01"
   },
   "items": [
@@ -30,65 +37,117 @@
       "order": 1,
       "enabled": true,
       "id": "01",
-      "title": "Website Development",
+      "title": "Full-Stack Web Applications",
       "image": "services/development.webp",
-      "description": "I design and develop fast, secure, and scalable websites tailored to your business goals. From simple landing pages to complete websites, every project is built using clean code, modern technologies, and performance-focused best practices."
+      "tags": ["Next.js", "React.js", "Node.js", "PostgreSQL"],
+      "description": "End-to-end web applications engineered for speed, security, and maintainability. From high-converting business sites to multi-module platforms, every build follows clean architecture and production best practices."
     },
     {
       "order": 2,
       "enabled": true,
       "id": "02",
-      "title": "Frontend Development (React.js)",
+      "title": "Frontend Engineering (React.js & Next.js)",
       "image": "services/react-development.webp",
-      "description": "I build dynamic, interactive, and high-performance user interfaces using React.js. My approach focuses on reusable components, smooth animations, clean architecture, and optimized rendering to deliver seamless and engaging user experiences."
+      "tags": ["React.js", "Next.js", "TypeScript", "GSAP"],
+      "description": "Dynamic, SSR-ready interfaces crafted with reusable component systems, smooth 60fps scroll/motion choreography, and optimized rendering for effortless user journeys."
     },
     {
       "order": 3,
       "enabled": true,
       "id": "03",
-      "title": "UI / UX Design",
+      "title": "UI / UX & Interactive Motion Systems",
       "image": "services/ui-ux-1.webp",
-      "description": "I create clean, modern, and user-centered UI/UX designs that focus on usability, accessibility, and visual clarity. Each design is carefully crafted to align with user behavior, brand identity, and overall product goals."
+      "tags": ["Figma", "Design Systems", "3D Tilt", "Accessibility"],
+      "description": "User-centered interfaces pairing visual clarity with purposeful micro-interactions, responsive spacing, and intuitive navigation tailored to real user behavior."
     },
     {
       "order": 4,
       "enabled": true,
       "id": "04",
-      "title": "Poster & Graphic Design",
-      "image": "services/graphic-design.webp",
-      "description": "I design visually striking posters, banners, and social media creatives that capture attention and communicate messages effectively. My designs are crafted to enhance brand presence, engagement, and visual consistency across digital platforms."
+      "title": "Enterprise ERP, CRM & RBAC Platforms",
+      "image": "services/product-development.webp",
+      "tags": ["Prisma ORM", "RBAC", "REST APIs", "IoT"],
+      "description": "Custom internal business software with role-based access control, inventory & workflow automation, audit trails, and real-time operational dashboards."
     },
     {
       "order": 5,
       "enabled": true,
       "id": "05",
-      "title": "Responsive & Mobile-First Design",
+      "title": "Responsive & Mobile-First Architecture",
       "image": "services/responsive-design.webp",
-      "description": "I follow a mobile-first design approach to ensure websites look and perform perfectly across all devices. Layouts are optimized for different screen sizes, browsers, and resolutions to deliver a consistent user experience."
+      "tags": ["Mobile-First", "Bootstrap", "Tailwind CSS", "Cross-Browser"],
+      "description": "Pixel-accurate layouts engineered to adapt seamlessly from compact mobile viewports to ultra-wide desktop displays with consistent touch ergonomics."
     },
     {
       "order": 6,
       "enabled": true,
       "id": "06",
-      "title": "SEO & Performance Optimization",
+      "title": "Technical SEO & Core Web Vitals",
       "image": "services/seo-optimization.webp",
-      "description": "I optimize websites for search engines and performance by improving Core Web Vitals, page speed, accessibility, and semantic structure. This helps increase visibility, rankings, and overall user engagement on modern search platforms."
+      "tags": ["Lighthouse", "SSR Metadata", "Schema", "Analytics"],
+      "description": "Comprehensive speed tuning, semantic markup, OpenGraph metadata, and Core Web Vitals optimization to boost search visibility and organic conversions."
     },
     {
       "order": 7,
       "enabled": true,
       "id": "07",
-      "title": "Website Maintenance & Support",
-      "image": "services/maintenance.webp",
-      "description": "I provide ongoing website maintenance, updates, security fixes, and performance monitoring. This ensures your website remains stable, secure, and up to date while continuing to perform reliably over time."
+      "title": "Brand Visuals & Poster Design",
+      "image": "services/graphic-design.webp",
+      "tags": ["Branding", "Posters", "Social Creatives", "Visual Identity"],
+      "description": "High-impact digital creatives, campaign posters, and cohesive visual assets designed to sharpen brand recall across web and social channels."
     },
     {
       "order": 8,
       "enabled": true,
       "id": "08",
-      "title": "Product Development",
-      "image": "services/product-development.webp",
-      "description": "I develop scalable and high-performance product-based software solutions, focusing on building reliable applications with clean architecture, efficient backend systems, and seamless user experiences for long-term growth."
+      "title": "Maintenance, CI/CD & Long-Term Support",
+      "image": "services/maintenance.webp",
+      "tags": ["Docker", "Vercel", "GitHub Actions", "Monitoring"],
+      "description": "Proactive updates, security hardening, performance audits, and automated deployment pipelines keeping your production systems fast and reliable."
     }
-  ]
+  ],
+  "process": {
+    "bgHeader": "Workflow",
+    "subTitle": "How I Deliver",
+    "heading": "From Architecture to Production Launch",
+    "steps": [
+      {
+        "order": 1,
+        "enabled": true,
+        "step": "01",
+        "title": "Discovery & Architecture",
+        "description": "Align on business goals, user flows, database schema, and API contracts before writing a single line of code.",
+        "tag": "Strategy"
+      },
+      {
+        "order": 2,
+        "enabled": true,
+        "step": "02",
+        "title": "UI/UX & Motion System",
+        "description": "Design clean responsive interfaces and GPU-smooth interactive states that feel intuitive on every device.",
+        "tag": "Design"
+      },
+      {
+        "order": 3,
+        "enabled": true,
+        "step": "03",
+        "title": "Full-Stack & AI Build",
+        "description": "Implement modular React/Next.js frontends, secure Node/PostgreSQL backends, RBAC, and AI/RAG integrations.",
+        "tag": "Engineering"
+      },
+      {
+        "order": 4,
+        "enabled": true,
+        "step": "04",
+        "title": "Speed, SEO & Launch",
+        "description": "Audit Core Web Vitals, configure SSR metadata and CI/CD pipelines, and ship a battle-tested release.",
+        "tag": "Scale"
+      }
+    ],
+    "cta": {
+      "title": "Ready to build something scalable?",
+      "subtitle": "Tell me about your product, ERP workflow, or web application and let's map out the best architecture.",
+      "buttonLabel": "Discuss Your Project"
+    }
+  }
 }

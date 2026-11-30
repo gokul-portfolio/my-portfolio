@@ -7,8 +7,8 @@
     "resumeUrl": "/resume.pdf",
     "resumeLabel": "Resume",
     "contactCta": {
-      "label": "Get Contact",
-      "mobileLabel": "Get Started",
+      "label": "Get Enquiry",
+      "mobileLabel": "Get Enquiry",
       "to": "/contact"
     },
     "mobileTagline": "Let’s build something amazing 🚀"
@@ -18,7 +18,8 @@
     { "order": 2, "enabled": true, "to": "/about", "label": "About", "end": false },
     { "order": 3, "enabled": true, "to": "/services", "label": "Services", "end": false },
     { "order": 4, "enabled": true, "to": "/projects", "label": "Projects", "end": false },
-    { "order": 5, "enabled": true, "to": "/gallery", "label": "Gallery", "end": false }
+    { "order": 5, "enabled": true, "to": "/gallery", "label": "Gallery", "end": false },
+    { "order": 6, "enabled": true, "to": "/contact", "label": "Contact", "end": false }
   ],
   "floatingMenu": [
     { "order": 1, "enabled": true, "to": "/", "label": "Home", "icon": "HiHome", "end": true },

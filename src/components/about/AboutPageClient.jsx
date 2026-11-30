@@ -2,14 +2,14 @@
 
 import React, { useMemo } from "react";
 import Aboutus from "./About";
+import AboutTimeline from "./AboutTimeline";
 import WhyChoose from "./WhyChoose";
-import WhyChooseMain from "../home/WhyChoose";
 import aboutContent from "../../content/about.json";
 import { sortByOrder } from "../../utils/contentHelpers";
 
 const SECTION_COMPONENTS = {
   aboutHero: Aboutus,
-  whyChooseMain: WhyChooseMain,
+  aboutTimeline: AboutTimeline,
   aboutStats: WhyChoose,
 };
 

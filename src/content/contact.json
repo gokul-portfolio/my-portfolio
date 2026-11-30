@@ -17,8 +17,6 @@
       "order": 1,
       "enabled": true,
       "className": "item-1",
-      "delay": "0.3s",
-      "animation": "animate__fadeInLeft",
       "icon": "MdEmail",
       "label": "Email Support",
       "href": "mailto:gokulnath2k24@gmail.com",
@@ -28,8 +26,6 @@
       "order": 2,
       "enabled": true,
       "className": "item-2",
-      "delay": "0.4s",
-      "animation": "animate__fadeInLeft",
       "icon": "MdPhoneInTalk",
       "label": "Call Assistance",
       "href": "tel:+917339114903",
@@ -38,22 +34,36 @@
     {
       "order": 3,
       "enabled": true,
+      "className": "item-5",
+      "icon": "BsLinkedin",
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/gokul-nath-6315a1317/",
+      "external": true
+    },
+    {
+      "order": 4,
+      "enabled": true,
+      "className": "item-6",
+      "icon": "BsInstagram",
+      "label": "Instagram",
+      "href": "https://www.instagram.com/kutti_gokul_/",
+      "external": true
+    },
+    {
+      "order": 5,
+      "enabled": true,
       "className": "item-3",
-      "delay": "0.5s",
-      "animation": "animate__fadeInRight",
       "icon": "BsGithub",
       "label": "GitHub",
       "href": "https://github.com/gokul-portfolio",
       "external": true
     },
     {
-      "order": 4,
+      "order": 6,
       "enabled": true,
       "className": "item-4",
-      "delay": "0.6s",
-      "animation": "animate__fadeInRight",
       "icon": "MdWhatsapp",
-      "label": "WhatsApp Help",
+      "label": "WhatsApp",
       "href": "https://wa.me/917339114903",
       "external": true
     }

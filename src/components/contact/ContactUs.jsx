@@ -4,7 +4,7 @@ import React, { useMemo } from "react";
 import { Container } from "react-bootstrap";
 import { MdEmail, MdPhoneInTalk, MdWhatsapp } from "react-icons/md";
 import { HiArrowRight } from "react-icons/hi";
-import { BsGithub } from "react-icons/bs";
+import { BsGithub, BsLinkedin, BsInstagram } from "react-icons/bs";
 import Button from "../common/Button";
 import { useEnquiry } from "../../context/enquiryContext";
 import contactContent from "../../content/contact.json";
@@ -15,7 +15,20 @@ const CONTACT_ICON_MAP = {
   MdEmail: <MdEmail />,
   MdPhoneInTalk: <MdPhoneInTalk />,
   BsGithub: <BsGithub />,
+  BsLinkedin: <BsLinkedin />,
+  BsInstagram: <BsInstagram />,
   MdWhatsapp: <MdWhatsapp />,
+};
+
+const renderCleanHeadline = (text = "") => {
+  if (!text.includes("'")) return text;
+  const parts = text.split("'");
+  return parts.map((part, idx) => (
+    <React.Fragment key={`${text}-${idx}`}>
+      {part}
+      {idx < parts.length - 1 && <span className="head-amp">&apos;</span>}
+    </React.Fragment>
+  ));
 };
 
 const ContactUs = () => {
@@ -60,8 +73,7 @@ const ContactUs = () => {
                     href={item.href}
                     target={item.external ? "_blank" : undefined}
                     rel={item.external ? "noopener noreferrer" : undefined}
-                    className={`contact-item ${item.className} wow ${item.animation}`}
-                    data-wow-delay={item.delay}
+                    className={`contact-item ${item.className}`}
                   >
                     {CONTACT_ICON_MAP[item.icon]}
                     <span>{item.label}</span>
@@ -72,11 +84,8 @@ const ContactUs = () => {
 
             {/* Right Contact Content + Actions */}
             <div className="contact-info-panel">
-              <div
-                className="contact-content-1 wow animate__fadeInUp"
-                data-wow-delay="0.7s"
-              >
-                <h2>{contactContent.headline}</h2>
+              <div className="contact-content-1">
+                <h2>{renderCleanHeadline(contactContent.headline)}</h2>
                 <p>{contactContent.description}</p>
               </div>
 

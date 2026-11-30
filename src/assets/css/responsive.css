@@ -590,7 +590,7 @@
 
     .project-btn-wrap {
         display: flex;
-        justify-content: end;
+        justify-content: flex-end;
         align-items: center;
     }
 
@@ -1622,4 +1622,105 @@
     .floating-menu a.is-expanded .floating-label {
         margin-left: 5px;
     }
+}
+
+
+@media (max-width: 767px) {
+  .about-sec {
+    padding-bottom: 84px;
+  }
+
+  .about-timeline-sec {
+    padding: 48px 0 36px;
+  }
+
+  .about-timeline-track {
+    padding-left: 34px;
+  }
+
+  .about-timeline-rail {
+    left: 11px;
+    transform: none;
+  }
+
+  .about-timeline-list {
+    gap: 22px;
+  }
+
+  .about-timeline-card {
+    width: 100%;
+    align-self: stretch !important;
+    transform: translate3d(0, 22px, 0);
+  }
+
+  .about-timeline-card--left .about-timeline-dot,
+  .about-timeline-card--right .about-timeline-dot {
+    left: -32px;
+    right: auto;
+    width: 18px;
+    height: 18px;
+  }
+
+  .about-timeline-connector {
+    display: none;
+  }
+
+  .about-timeline-card-inner {
+    padding: 20px 18px;
+  }
+
+  .about-timeline-card-inner h3 {
+    font-size: 19px;
+  }
+}
+
+@media (hover: none) {
+  .about-main-img-inner {
+    transform: translate3d(0, calc(var(--about-hero-p, 0) * -14px), 0) !important;
+  }
+}
+
+
+@media (max-width: 991px) {
+  .service-parent {
+    min-height: auto;
+    padding: 32px 0 24px;
+  }
+
+  .service-parent .service-hero-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .service-parent .parent-overlay-box-2 {
+    max-width: 100%;
+    padding-right: 0;
+    text-align: center;
+    justify-self: center;
+  }
+
+  .service-parent .parent-overlay-box-2::after {
+    display: none;
+  }
+
+  .service-hero-actions {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 767px) {
+  .service-process-sec {
+    padding: 48px 0 56px;
+  }
+
+  .service-process-cta {
+    padding: 22px 18px;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .service-accordian-wrap {
+    flex-direction: column;
+    gap: 16px;
+  }
 }
