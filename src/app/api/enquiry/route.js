@@ -69,7 +69,7 @@ const buildVisitorAckHtml = ({ name, email, phone, service, message }) => `
         </div>
         <p style="margin:0;color:#94a3b8;font-size:13px;">
           Best regards,<br/>
-          <strong style="color:#ff3838;">Gokulnath T</strong> · Software Engineer (Full-Stack &amp; AI-Assisted Development)
+          <strong style="color:#ff3838;">Gokul</strong> · Software Engineer (Full-Stack &amp; AI-Assisted Development)
         </p>
       </div>
     </div>
@@ -122,7 +122,7 @@ export async function POST(request) {
       await transporter.sendMail({
         from: `"${fromName}" <${fromEmail}>`,
         to: email,
-        subject: "Thank you for contacting Gokulnath T",
+        subject: "Thank you for contacting Gokul",
         html: buildVisitorAckHtml({ name, email, phone, service, message }),
       });
     } catch (ackError) {

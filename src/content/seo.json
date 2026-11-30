@@ -1,12 +1,12 @@
 {
   "home": {
     "title": "Gokul Portfolio | Software Engineer & Full-Stack Developer",
-    "description": "Gokulnath T portfolio showcasing Software Engineering, Full-Stack MERN/Next.js development, Enterprise ERP/CRM, and AI-assisted applications."
+    "description": "Gokul portfolio showcasing Software Engineering, Full-Stack MERN/Next.js development, Enterprise ERP/CRM, and AI-assisted applications."
   },
   "about": {
     "title": "About | Gokul Portfolio – Software Engineer & Full-Stack Developer",
-    "description": "Learn more about Gokulnath T, a Software Engineer specializing in React.js, Next.js, Node.js, UI/UX design, and scalable web applications.",
-    "keywords": "Gokul, Gokulnath, About, Software Engineer, MERN Stack Developer, Full Stack Developer, Portfolio"
+    "description": "Learn more about Gokul, a Software Engineer specializing in React.js, Next.js, Node.js, UI/UX design, and scalable web applications.",
+    "keywords": "Gokul, About, Software Engineer, MERN Stack Developer, Full Stack Developer, Portfolio"
   },
   "services": {
     "title": "Our Services | What We Offer",
@@ -32,7 +32,7 @@
   },
   "contact": {
     "title": "Contact | Gokul Portfolio — Software Engineer & Full-Stack Developer",
-    "description": "Get in touch with Gokulnath T for full-stack web development, UI/UX design, and scalable software applications.",
+    "description": "Get in touch with Gokul for full-stack web development, UI/UX design, and scalable software applications.",
     "keywords": "Contact Gokul, Full Stack Developer Contact, Software Engineer Contact, Hire Developer",
     "ogTitle": "Contact | Gokul Portfolio",
     "ogDescription": "Contact Gokul for full-stack development, UI/UX design, and modern web application projects."

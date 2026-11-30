@@ -68,7 +68,7 @@
       { "order": 5, "enabled": true, "label": "Contact", "to": "/contact", "external": false }
     ],
     "creditPrefix": "Designed & Developed by",
-    "creditAuthor": "Gokulnath T",
+    "creditAuthor": "Gokul",
     "creditSuffix": "with",
     "socialPlatforms": ["linkedin", "github", "instagram"]
   },

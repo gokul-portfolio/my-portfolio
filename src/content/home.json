@@ -6,7 +6,7 @@
       "type": "banner",
       "data": {
         "subtitle": "HI, I’M",
-        "title": "GOKULNATH",
+        "title": "GOKUL",
         "role": "SOFTWARE ENGINEER",
         "summary": "Software Engineer with 2+ years of experience delivering 30+ real-world projects across Full-Stack, Enterprise ERP/CRM, and AI-assisted applications. Proficient in React.js, Next.js, Node.js, Express.js, TypeScript, PostgreSQL & Prisma ORM, modern GSAP/3D UI, and agentic AI workflows (Claude, MCP & RAG).",
         "cta": {
@@ -46,7 +46,7 @@
           }
         ],
         "image": "home/why-us.webp",
-        "imageAlt": "Gokulnath - Full Stack Software Engineer",
+        "imageAlt": "Gokul - Full Stack Software Engineer",
         "images": [
           {
             "order": 1,
@@ -243,7 +243,7 @@
         ],
         "description": "With 2+ years of hands-on full-stack experience across Enterprise ERP/CRM platforms at Kaizen Infinities and dynamic e-commerce web apps at Cloud Dreams, I architect modular TypeScript systems backed by PostgreSQL, Prisma ORM, RBAC security, and Lighthouse-tuned performance.",
         "image": "home/why-us.webp",
-        "imageAlt": "Gokulnath - Full Stack Architecture Illustration",
+        "imageAlt": "Gokul - Full Stack Architecture Illustration",
         "tickIcon": "icons/tick.webp",
         "points": [
           { "order": 1, "enabled": true, "text": "React.js, Next.js & TypeScript" },

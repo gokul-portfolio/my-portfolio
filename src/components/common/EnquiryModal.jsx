@@ -149,7 +149,7 @@ const EnquiryModal = () => {
             <h3 className="main-head">Enquiry Sent!</h3>
             <p>
               Thank you for reaching out. Your message has been delivered to{" "}
-              <strong>Gokulnath T</strong>, and a confirmation email is on its way.
+              <strong>Gokul</strong>, and a confirmation email is on its way.
             </p>
             <button
               type="button"

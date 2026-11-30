@@ -46,7 +46,7 @@ const Aboutus = ({ data = DEFAULT_ABOUT_DATA }) => {
     const ordered = sortByOrder(data.images);
     if (ordered.length > 0) return ordered;
     if (data.image) {
-      return [{ order: 1, src: data.image, alt: data.imageAlt || "About Gokulnath" }];
+      return [{ order: 1, src: data.image, alt: data.imageAlt || "About Gokul" }];
     }
     return [];
   }, [data.images, data.image, data.imageAlt]);
@@ -239,7 +239,7 @@ const Aboutus = ({ data = DEFAULT_ABOUT_DATA }) => {
                     <img
                       src={resolveImage(item.src)}
                       className="img-fluid"
-                      alt={item.alt || data.imageAlt || "About Gokulnath"}
+                      alt={item.alt || data.imageAlt || "About Gokul"}
                     />
                   </button>
                 ))}
