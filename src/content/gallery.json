@@ -1,0 +1,300 @@
+{
+  "head": {
+    "bgHeader": "Gallery",
+    "heading": "Our Recent Works & Creations",
+    "description": "Explore a curated collection of our recent projects showcasing creativity, innovation, and attention to detail across design and development.",
+    "cta": {
+      "label": "Contact Us",
+      "to": "/contact"
+    },
+    "image": "gallery/gallery-head.webp",
+    "imageAlt": "Gallery Showcase"
+  },
+  "main": {
+    "bgHeader": "Our Creative Showcase",
+    "subTitle": "Gallery",
+    "overlayLabel": "Gallery",
+    "itemsPerPage": 8,
+    "posterDescription": "Brand & social media poster design",
+    "tabs": [
+      {
+        "order": 1,
+        "enabled": true,
+        "key": "all",
+        "label": "All Items"
+      },
+      {
+        "order": 2,
+        "enabled": true,
+        "key": "web",
+        "label": "Web"
+      },
+      {
+        "order": 3,
+        "enabled": true,
+        "key": "ui",
+        "label": "UI"
+      },
+      {
+        "order": 4,
+        "enabled": true,
+        "key": "branding",
+        "label": "Branding"
+      }
+    ]
+  },
+  "items": [
+    {
+      "order": 1,
+      "enabled": true,
+      "id": 1,
+      "category": "web",
+      "src": "projects/heavenskey/img-1.webp",
+      "title": "HeavensKey Real Estate Website",
+      "description": "Responsive real estate website showcasing premium properties"
+    },
+    {
+      "order": 2,
+      "enabled": true,
+      "id": 2,
+      "category": "web",
+      "src": "projects/heavenskey/img-2.webp",
+      "title": "HeavensKey Property Layout",
+      "description": "Clean property listing layout with modern UI"
+    },
+    {
+      "order": 3,
+      "enabled": true,
+      "id": 3,
+      "category": "web",
+      "src": "projects/heavenskey/img-3.webp",
+      "title": "HeavensKey UI Section",
+      "description": "Professional UI section designed for property browsing"
+    },
+    {
+      "order": 4,
+      "enabled": true,
+      "id": 4,
+      "category": "web",
+      "src": "projects/rubymuse/img-1.webp",
+      "title": "RubyMuse Fashion Website",
+      "description": "Modern fashion e-commerce web layout"
+    },
+    {
+      "order": 5,
+      "enabled": true,
+      "id": 5,
+      "category": "ui",
+      "src": "projects/rubymuse/img-3.webp",
+      "title": "RubyMuse UI Design",
+      "description": "Premium fashion UI focused on visual appeal"
+    },
+    {
+      "order": 6,
+      "enabled": true,
+      "id": 6,
+      "category": "ui",
+      "src": "projects/rubymuse/img-2.webp",
+      "title": "RubyMuse Product UI",
+      "description": "Clean product-focused UI design"
+    },
+    {
+      "order": 7,
+      "enabled": true,
+      "id": 7,
+      "category": "web",
+      "src": "projects/axiogen/img-1.webp",
+      "title": "Axiogen Biotech Website",
+      "description": "Corporate biotech website with clean structure"
+    },
+    {
+      "order": 8,
+      "enabled": true,
+      "id": 8,
+      "category": "web",
+      "src": "projects/axiogen/img-2.webp",
+      "title": "Axiogen Services Section",
+      "description": "Structured layout for biotech services"
+    },
+    {
+      "order": 9,
+      "enabled": true,
+      "id": 9,
+      "category": "web",
+      "src": "projects/ponniyakai/img-1.webp",
+      "title": "Ponniyarkai Organic Products",
+      "description": "Organic product website UI for traditional foods"
+    },
+    {
+      "order": 10,
+      "enabled": true,
+      "id": 10,
+      "category": "web",
+      "src": "projects/ponniyakai/img-2.webp",
+      "title": "Ponniyarkai Product Display",
+      "description": "Clean product presentation layout"
+    },
+    {
+      "order": 11,
+      "enabled": true,
+      "id": 11,
+      "category": "web",
+      "src": "projects/illampirai/img-1.webp",
+      "title": "Ilampirai Corporate Website",
+      "description": "Simple and professional static business website"
+    },
+    {
+      "order": 12,
+      "enabled": true,
+      "id": 12,
+      "category": "web",
+      "src": "projects/illampirai/img-2.webp",
+      "title": "Ilampirai UI Section",
+      "description": "Minimal corporate UI layout"
+    },
+    {
+      "order": 13,
+      "enabled": true,
+      "id": 13,
+      "category": "web",
+      "src": "projects/siri-polymers/img-1.webp",
+      "title": "Siri Polymers Website",
+      "description": "Industrial website for agriculture polymer products"
+    },
+    {
+      "order": 14,
+      "enabled": true,
+      "id": 14,
+      "category": "web",
+      "src": "projects/siri-polymers/img-2.webp",
+      "title": "Siri Polymers Product Section",
+      "description": "Product-focused industrial UI design"
+    },
+    {
+      "order": 15,
+      "enabled": true,
+      "id": 15,
+      "category": "web",
+      "src": "projects/1step2step/img-1.webp",
+      "title": "1Step2Step Child Care Website",
+      "description": "Child-friendly website designed for parent trust"
+    },
+    {
+      "order": 16,
+      "enabled": true,
+      "id": 16,
+      "category": "web",
+      "src": "projects/1step2step/img-2.webp",
+      "title": "Day Care Program Section",
+      "description": "Clear presentation of child care programs"
+    },
+    {
+      "order": 17,
+      "enabled": true,
+      "id": 17,
+      "category": "web",
+      "src": "projects/fabtex/img-1.webp",
+      "title": "Fabtex Baling Press Website",
+      "description": "Industrial website for machinery manufacturer"
+    },
+    {
+      "order": 18,
+      "enabled": true,
+      "id": 18,
+      "category": "web",
+      "src": "projects/fabtex/img-2.webp",
+      "title": "Fabtex Product UI",
+      "description": "Machine-focused product detail layout"
+    },
+    {
+      "order": 19,
+      "enabled": true,
+      "id": 19,
+      "category": "web",
+      "src": "projects/mr-taxi/img-1.webp",
+      "title": "Mr.Taxi Tours & Travels",
+      "description": "Travel agency website with booking-focused UI"
+    },
+    {
+      "order": 20,
+      "enabled": true,
+      "id": 20,
+      "category": "web",
+      "src": "projects/mr-taxi/img-2.webp",
+      "title": "Taxi Services Section",
+      "description": "Service-focused travel UI layout"
+    },
+    {
+      "order": 21,
+      "enabled": true,
+      "id": 21,
+      "category": "web",
+      "src": "projects/peoples-laundry/img-1.webp",
+      "title": "People’s Laundry Website",
+      "description": "Local laundry service website with clean UI"
+    },
+    {
+      "order": 22,
+      "enabled": true,
+      "id": 22,
+      "category": "web",
+      "src": "projects/peoples-laundry/img-2.webp",
+      "title": "Laundry Services Section",
+      "description": "Service layout optimized for local customers"
+    },
+    {
+      "order": 23,
+      "enabled": true,
+      "id": 23,
+      "category": "web",
+      "src": "projects/organico/img-1.webp",
+      "title": "Organico React E-commerce",
+      "description": "React-based e-commerce UI for learning purposes"
+    },
+    {
+      "order": 24,
+      "enabled": true,
+      "id": 24,
+      "category": "ui",
+      "src": "projects/organico/img-2.webp",
+      "title": "Organico Product UI",
+      "description": "Reusable React UI components for products"
+    },
+    {
+      "order": 25,
+      "enabled": true,
+      "id": 25,
+      "category": "ui",
+      "src": "layout/1step2step/img-1.webp",
+      "title": "1Step2Step UI/UX Design",
+      "description": "Child care UI/UX case study screens"
+    },
+    {
+      "order": 26,
+      "enabled": true,
+      "id": 26,
+      "category": "web",
+      "src": "projects/5k-car-care/img-1.webp",
+      "title": "5k car care",
+      "description": "5k Car care screens"
+    },
+    {
+      "order": 27,
+      "enabled": true,
+      "id": 27,
+      "category": "web",
+      "src": "projects/nodezipper/img-1.webp",
+      "title": "node Zipper",
+      "description": "Notes screens"
+    },
+    {
+      "order": 28,
+      "enabled": true,
+      "id": 28,
+      "category": "web",
+      "src": "projects/taskytick/img-1.webp",
+      "title": "Tasktick ",
+      "description": "Tacktick screens"
+    }
+  ]
+}

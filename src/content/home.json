@@ -1,0 +1,312 @@
+{
+  "sections": [
+    {
+      "order": 1,
+      "enabled": true,
+      "type": "banner",
+      "data": {
+        "subtitle": "HI, I’M",
+        "title": "GOKULNATH",
+        "role": "SOFTWARE ENGINEER",
+        "summary": "Software Engineer with 2+ years of experience delivering 30+ real-world projects across Full-Stack, Enterprise ERP/CRM, and AI-assisted applications. Proficient in React.js, Next.js, Node.js, Express.js, TypeScript, PostgreSQL & Prisma ORM, modern GSAP/3D UI, and agentic AI workflows (Claude, MCP & RAG).",
+        "cta": {
+          "label": "Get Started",
+          "to": "/about"
+        },
+        "portraitImage": "banner/banner-img-1.png",
+        "portraitAlt": "Gokul Portrait",
+        "arrowImage": "shape/arrow-1.png"
+      }
+    },
+    {
+      "order": 2,
+      "enabled": true,
+      "type": "aboutPreview",
+      "data": {
+        "subTitle": "About Me",
+        "headingLines": [
+          "Architecting Scalable",
+          "Enterprise & AI Systems"
+        ],
+        "description": "Full-Stack Software Engineer with 2+ years of experience delivering 30+ real-world projects and M.Sc. Computer Science (8.5 CGPA). Currently building Enterprise ERP, CRM, RBAC, and IoT platforms at Kaizen Infinities—and previously engineered responsive web and e-commerce platforms at Cloud Dreams—using React.js, Next.js, TypeScript, Node.js, PostgreSQL, and Prisma ORM.",
+        "highlights": [
+          {
+            "order": 1,
+            "enabled": true,
+            "company": "Kaizen Infinities",
+            "period": "06/2026 – Present",
+            "role": "Software Developer · Enterprise ERP, CRM & IoT"
+          },
+          {
+            "order": 2,
+            "enabled": true,
+            "company": "Cloud Dreams",
+            "period": "08/2024 – 04/2026",
+            "role": "Full Stack Web Developer · Web, E-Commerce & SEO"
+          }
+        ],
+        "image": "home/why-us.webp",
+        "imageAlt": "Gokulnath - Full Stack Software Engineer",
+        "images": [
+          {
+            "order": 1,
+            "enabled": true,
+            "src": "home/why-us.webp",
+            "alt": "Full-Stack Developer 3D Workspace",
+            "tag": "Full-Stack Engineering"
+          },
+          {
+            "order": 2,
+            "enabled": true,
+            "src": "services/product-development.webp",
+            "alt": "Dual-Monitor Enterprise ERP & CRM Setup",
+            "tag": "Enterprise ERP & CRM"
+          },
+          {
+            "order": 3,
+            "enabled": true,
+            "src": "services/react-development.webp",
+            "alt": "React, Next.js & TypeScript Code Interface",
+            "tag": "React, Next.js & TS"
+          },
+          {
+            "order": 4,
+            "enabled": true,
+            "src": "about/about-1.webp",
+            "alt": "AI-Assisted & Modern UI Developer Avatar",
+            "tag": "AI & Modern 3D UI"
+          }
+        ],
+        "progressBars": [
+          { "order": 1, "enabled": true, "label": "Frontend Architecture (React.js, Next.js, TypeScript)", "percent": 96, "color": "red" },
+          { "order": 2, "enabled": true, "label": "Backend, REST APIs & DB (Node.js, PostgreSQL, Prisma)", "percent": 90, "color": "green" },
+          { "order": 3, "enabled": true, "label": "Enterprise ERP/CRM, UI/UX & AI Workflows", "percent": 88, "color": "yellow" }
+        ],
+        "cta": {
+          "label": "Explore Experience",
+          "to": "/about"
+        }
+      }
+    },
+    {
+      "order": 3,
+      "enabled": true,
+      "type": "marquee",
+      "data": {
+        "topItems": [
+          { "order": 1, "enabled": true, "text": "FULL-STACK ENGINEER" },
+          { "order": 2, "enabled": true, "text": "REACT.JS & NEXT.JS" },
+          { "order": 3, "enabled": true, "text": "NODE.JS & EXPRESS.JS" },
+          { "order": 4, "enabled": true, "text": "POSTGRESQL & PRISMA ORM" },
+          { "order": 5, "enabled": true, "text": "TYPESCRIPT ARCHITECTURE" }
+        ],
+        "bottomItems": [
+          { "order": 1, "enabled": true, "text": "AI-ASSISTED APPLICATIONS" },
+          { "order": 2, "enabled": true, "text": "ENTERPRISE ERP & CRM" },
+          { "order": 3, "enabled": true, "text": "CLAUDE • MCP & RAG" },
+          { "order": 4, "enabled": true, "text": "3D UI & GSAP MOTION" },
+          { "order": 5, "enabled": true, "text": "30+ REAL-WORLD PROJECTS" }
+        ]
+      }
+    },
+    {
+      "order": 4,
+      "enabled": true,
+      "type": "skills",
+      "data": {
+        "bgHeader": "Our Skills",
+        "heading": "Technologies I Work With",
+        "items": [
+          { "order": 1, "enabled": true, "name": "React.js", "icon": "icons/react.webp" },
+          { "order": 2, "enabled": true, "name": "Next.js", "icon": "icons/nextjs.svg" },
+          { "order": 3, "enabled": true, "name": "TypeScript", "icon": "icons/typescript.svg" },
+          { "order": 4, "enabled": true, "name": "JavaScript", "icon": "icons/javascript.webp" },
+          { "order": 5, "enabled": true, "name": "HTML5", "icon": "icons/html.webp" },
+          { "order": 6, "enabled": true, "name": "CSS3", "icon": "icons/css.webp" },
+          { "order": 7, "enabled": true, "name": "Tailwind CSS", "icon": "icons/tailwind.webp" },
+          { "order": 8, "enabled": true, "name": "Bootstrap 5", "icon": "icons/bootstrap.webp" },
+          { "order": 9, "enabled": true, "name": "Redux Toolkit", "icon": "icons/redux.svg" },
+          { "order": 10, "enabled": true, "name": "Node.js", "icon": "icons/node.webp" },
+          { "order": 11, "enabled": true, "name": "Express.js", "icon": "icons/express.webp" },
+          { "order": 12, "enabled": true, "name": "PHP", "icon": "icons/php.webp" },
+          { "order": 13, "enabled": true, "name": "JWT Auth", "icon": "icons/jwt.svg" },
+          { "order": 14, "enabled": true, "name": "PostgreSQL", "icon": "icons/postgresql.svg" },
+          { "order": 15, "enabled": true, "name": "Prisma ORM", "icon": "icons/prisma.svg" },
+          { "order": 16, "enabled": true, "name": "MongoDB", "icon": "icons/mongodb.webp" },
+          { "order": 17, "enabled": true, "name": "MySQL", "icon": "icons/mysql.webp" },
+          { "order": 18, "enabled": true, "name": "Git", "icon": "icons/git.webp" },
+          { "order": 19, "enabled": true, "name": "GitHub", "icon": "icons/github.webp" },
+          { "order": 20, "enabled": true, "name": "Docker", "icon": "icons/docker.svg" },
+          { "order": 21, "enabled": true, "name": "Vercel", "icon": "icons/vercel.svg" },
+          { "order": 22, "enabled": true, "name": "Netlify", "icon": "icons/netlify.svg" },
+          { "order": 23, "enabled": true, "name": "Postman", "icon": "icons/postman.webp" },
+          { "order": 24, "enabled": true, "name": "VS Code", "icon": "icons/vscode.svg" },
+          { "order": 25, "enabled": true, "name": "Figma", "icon": "icons/figma.webp" },
+          { "order": 26, "enabled": true, "name": "Lighthouse", "icon": "icons/lighthouse.svg" },
+          { "order": 27, "enabled": true, "name": "Google Analytics", "icon": "icons/googleanalytics.webp" },
+          { "order": 28, "enabled": true, "name": "Search Console", "icon": "icons/searchconsole.webp" }
+        ]
+      }
+    },
+    {
+      "order": 5,
+      "enabled": true,
+      "type": "cta",
+      "data": {
+        "headingPrefix": "Ready to",
+        "headingHighlight": "Build Your Website",
+        "headingSuffix": "?",
+        "description": "I help businesses and brands create modern, responsive, and high-performance websites. From static and dynamic websites to full e-commerce platforms, I deliver scalable digital solutions that help your business grow online.",
+        "image": "home/cta-img-1.png",
+        "cta": {
+          "label": "Call Us Today",
+          "href": "tel:+917339114903"
+        }
+      }
+    },
+    {
+      "order": 6,
+      "enabled": true,
+      "type": "servicesPreview",
+      "data": {
+        "subTitle": "What I Do",
+        "headingLines": [
+          "Engineering Scalable",
+          "Enterprise & Web Systems"
+        ],
+        "cta": {
+          "label": "Explore Services",
+          "to": "/services"
+        },
+        "cards": [
+          {
+            "order": 1,
+            "enabled": true,
+            "title": "Full-Stack Web Apps",
+            "subtitle": "React.js · Next.js · TypeScript",
+            "image": "services/react-development.webp",
+            "link": "/projects"
+          },
+          {
+            "order": 2,
+            "enabled": true,
+            "title": "Enterprise ERP & CRM",
+            "subtitle": "SUNSEA ERP · Inventory, BOM & RBAC",
+            "image": "services/product-development.webp",
+            "link": "/projects"
+          },
+          {
+            "order": 3,
+            "enabled": true,
+            "title": "Backend & DB Design",
+            "subtitle": "Node.js · PostgreSQL · Prisma ORM",
+            "image": "services/development.webp",
+            "link": "/services"
+          },
+          {
+            "order": 4,
+            "enabled": true,
+            "title": "E-Commerce & IoT",
+            "subtitle": "Online Storefronts · Device Sync",
+            "image": "services/web-development.webp",
+            "link": "/projects"
+          },
+          {
+            "order": 5,
+            "enabled": true,
+            "title": "UI / UX & 3D Motion",
+            "subtitle": "Tailwind CSS · GSAP · Figma",
+            "image": "services/ui-ux.webp",
+            "link": "/services"
+          },
+          {
+            "order": 6,
+            "enabled": true,
+            "title": "Technical SEO & Speed",
+            "subtitle": "Core Web Vitals · Lighthouse",
+            "image": "services/seo-optimization.webp",
+            "link": "/services"
+          }
+        ]
+      }
+    },
+    {
+      "order": 7,
+      "enabled": true,
+      "type": "whyChoose",
+      "data": {
+        "bgHeader": "Why Choose Me",
+        "subTitle": "Why Me",
+        "headingLines": [
+          "Engineering Secure &",
+          "Scalable Full-Stack Systems"
+        ],
+        "description": "With 2+ years of hands-on full-stack experience across Enterprise ERP/CRM platforms at Kaizen Infinities and dynamic e-commerce web apps at Cloud Dreams, I architect modular TypeScript systems backed by PostgreSQL, Prisma ORM, RBAC security, and Lighthouse-tuned performance.",
+        "image": "home/why-us.webp",
+        "imageAlt": "Gokulnath - Full Stack Architecture Illustration",
+        "tickIcon": "icons/tick.webp",
+        "points": [
+          { "order": 1, "enabled": true, "text": "React.js, Next.js & TypeScript" },
+          { "order": 2, "enabled": true, "text": "Node.js, Express, PostgreSQL & Prisma" },
+          { "order": 3, "enabled": true, "text": "Enterprise ERP, CRM & IoT Sync" },
+          { "order": 4, "enabled": true, "text": "JWT Auth, RBAC & Audit Governance" },
+          { "order": 5, "enabled": true, "text": "Core Web Vitals & Technical SEO" },
+          { "order": 6, "enabled": true, "text": "AI Workflows (Claude, MCP & RAG)" }
+        ],
+        "cta": {
+          "label": "Explore Projects",
+          "to": "/projects"
+        }
+      }
+    },
+    {
+      "order": 8,
+      "enabled": true,
+      "type": "pills",
+      "data": {
+        "subTitle": "CORE CAPABILITIES",
+        "heading": "Engineered for Scale & Modern Performance",
+        "icon": "icons/smile.webp",
+        "items": [
+          { "order": 1, "enabled": true, "theme": "coral", "text": "React.js & Next.js" },
+          { "order": 2, "enabled": true, "theme": "indigo", "text": "Node.js & Express.js" },
+          { "order": 3, "enabled": true, "theme": "emerald", "text": "SUNSEA ERP & CRM" },
+          { "order": 4, "enabled": true, "theme": "amber", "text": "Claude, MCP & RAG" },
+          { "order": 5, "enabled": true, "theme": "indigo", "text": "TypeScript Architecture" },
+          { "order": 6, "enabled": true, "theme": "emerald", "text": "PostgreSQL & Prisma ORM" },
+          { "order": 7, "enabled": true, "theme": "amber", "text": "JWT Auth & RBAC" },
+          { "order": 8, "enabled": true, "theme": "coral", "text": "Docker, Vercel & Netlify" },
+          { "order": 9, "enabled": true, "theme": "emerald", "text": "Tailwind & Redux Toolkit" },
+          { "order": 10, "enabled": true, "theme": "amber", "text": "MongoDB & MySQL" },
+          { "order": 11, "enabled": true, "theme": "coral", "text": "Inventory, BOM & Payroll" },
+          { "order": 12, "enabled": true, "theme": "indigo", "text": "GitHub Actions CI/CD" },
+          { "order": 13, "enabled": true, "theme": "amber", "text": "3D UI & GSAP Motion" },
+          { "order": 14, "enabled": true, "theme": "coral", "text": "RESTful APIs & Zod" },
+          { "order": 15, "enabled": true, "theme": "indigo", "text": "IoT Device Integration" },
+          { "order": 16, "enabled": true, "theme": "emerald", "text": "Core Web Vitals & SEO" }
+        ]
+      }
+    },
+    {
+      "order": 9,
+      "enabled": true,
+      "type": "projectsPreview",
+      "data": {
+        "bgHeader": "Our Best Projects",
+        "subTitle": "Projects",
+        "headingLines": [
+          "Explore Our Best Recently",
+          "Completed Projects"
+        ],
+        "initialCount": 4,
+        "stepCount": 2,
+        "lessLabel": "− Less",
+        "moreLabel": "+ More",
+        "viewAllCta": {
+          "label": "View All Projects",
+          "to": "/projects"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "hero": {
+    "bgHeader": "Our Services",
+    "heading": "Solutions Designed to Grow Your Business",
+    "image": "home/head.png",
+    "imageAlt": "Service Visual",
+    "strategyTitle": "Strategy-Driven Digital Services",
+    "strategyDescription": "We build smart digital solutions using modern technology and user-focused design to drive sustainable growth.",
+    "counters": [
+      { "order": 1, "enabled": true, "end": 40, "suffix": "+", "label": "Projects Delivered" },
+      { "order": 2, "enabled": true, "end": 98, "suffix": "%", "label": "Client Satisfaction" }
+    ],
+    "marqueeItems": [
+      { "order": 1, "enabled": true, "text": "Website Development" },
+      { "order": 2, "enabled": true, "text": "UI / UX Design" },
+      { "order": 3, "enabled": true, "text": "React Development" },
+      { "order": 4, "enabled": true, "text": "Backend Development" },
+      { "order": 5, "enabled": true, "text": "API Integration" },
+      { "order": 6, "enabled": true, "text": "Performance Optimization" },
+      { "order": 7, "enabled": true, "text": "SEO-Friendly Coding" }
+    ]
+  },
+  "accordion": {
+    "bgHeader": "My Services",
+    "subTitle": "Services",
+    "defaultActiveKey": "01"
+  },
+  "items": [
+    {
+      "order": 1,
+      "enabled": true,
+      "id": "01",
+      "title": "Website Development",
+      "image": "services/development.webp",
+      "description": "I design and develop fast, secure, and scalable websites tailored to your business goals. From simple landing pages to complete websites, every project is built using clean code, modern technologies, and performance-focused best practices."
+    },
+    {
+      "order": 2,
+      "enabled": true,
+      "id": "02",
+      "title": "Frontend Development (React.js)",
+      "image": "services/react-development.webp",
+      "description": "I build dynamic, interactive, and high-performance user interfaces using React.js. My approach focuses on reusable components, smooth animations, clean architecture, and optimized rendering to deliver seamless and engaging user experiences."
+    },
+    {
+      "order": 3,
+      "enabled": true,
+      "id": "03",
+      "title": "UI / UX Design",
+      "image": "services/ui-ux-1.webp",
+      "description": "I create clean, modern, and user-centered UI/UX designs that focus on usability, accessibility, and visual clarity. Each design is carefully crafted to align with user behavior, brand identity, and overall product goals."
+    },
+    {
+      "order": 4,
+      "enabled": true,
+      "id": "04",
+      "title": "Poster & Graphic Design",
+      "image": "services/graphic-design.webp",
+      "description": "I design visually striking posters, banners, and social media creatives that capture attention and communicate messages effectively. My designs are crafted to enhance brand presence, engagement, and visual consistency across digital platforms."
+    },
+    {
+      "order": 5,
+      "enabled": true,
+      "id": "05",
+      "title": "Responsive & Mobile-First Design",
+      "image": "services/responsive-design.webp",
+      "description": "I follow a mobile-first design approach to ensure websites look and perform perfectly across all devices. Layouts are optimized for different screen sizes, browsers, and resolutions to deliver a consistent user experience."
+    },
+    {
+      "order": 6,
+      "enabled": true,
+      "id": "06",
+      "title": "SEO & Performance Optimization",
+      "image": "services/seo-optimization.webp",
+      "description": "I optimize websites for search engines and performance by improving Core Web Vitals, page speed, accessibility, and semantic structure. This helps increase visibility, rankings, and overall user engagement on modern search platforms."
+    },
+    {
+      "order": 7,
+      "enabled": true,
+      "id": "07",
+      "title": "Website Maintenance & Support",
+      "image": "services/maintenance.webp",
+      "description": "I provide ongoing website maintenance, updates, security fixes, and performance monitoring. This ensures your website remains stable, secure, and up to date while continuing to perform reliably over time."
+    },
+    {
+      "order": 8,
+      "enabled": true,
+      "id": "08",
+      "title": "Product Development",
+      "image": "services/product-development.webp",
+      "description": "I develop scalable and high-performance product-based software solutions, focusing on building reliable applications with clean architecture, efficient backend systems, and seamless user experiences for long-term growth."
+    }
+  ]
+}

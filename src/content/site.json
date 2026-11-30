@@ -1,0 +1,80 @@
+{
+  "brand": {
+    "name": "Gokul",
+    "logo": "logo.png",
+    "footerLogo": "favicon.png",
+    "logoAlt": "Gokul Logo",
+    "resumeUrl": "/resume.pdf",
+    "resumeLabel": "Resume",
+    "contactCta": {
+      "label": "Get Contact",
+      "mobileLabel": "Get Started",
+      "to": "/contact"
+    },
+    "mobileTagline": "Let’s build something amazing 🚀"
+  },
+  "navItems": [
+    { "order": 1, "enabled": true, "to": "/", "label": "Home", "end": true },
+    { "order": 2, "enabled": true, "to": "/about", "label": "About", "end": false },
+    { "order": 3, "enabled": true, "to": "/services", "label": "Services", "end": false },
+    { "order": 4, "enabled": true, "to": "/projects", "label": "Projects", "end": false },
+    { "order": 5, "enabled": true, "to": "/gallery", "label": "Gallery", "end": false }
+  ],
+  "floatingMenu": [
+    { "order": 1, "enabled": true, "to": "/", "label": "Home", "icon": "HiHome", "end": true },
+    { "order": 2, "enabled": true, "to": "/about", "label": "About", "icon": "HiUser", "end": false, "dividerAfter": true },
+    { "order": 3, "enabled": true, "to": "/projects", "label": "Work", "icon": "HiBriefcase", "end": false },
+    { "order": 4, "enabled": true, "to": "/gallery", "label": "Gallery", "icon": "HiPhotograph", "end": false },
+    { "order": 5, "enabled": true, "to": "/contact", "label": "Contact", "icon": "HiMail", "end": false }
+  ],
+  "socialLinks": [
+    {
+      "order": 1,
+      "enabled": true,
+      "platform": "linkedin",
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/gokul-nath-6315a1317/"
+    },
+    {
+      "order": 2,
+      "enabled": true,
+      "platform": "github",
+      "label": "GitHub",
+      "href": "https://github.com/gokul-portfolio"
+    },
+    {
+      "order": 3,
+      "enabled": true,
+      "platform": "instagram",
+      "label": "Instagram",
+      "href": "https://www.instagram.com/kutti_gokul_/"
+    },
+    {
+      "order": 4,
+      "enabled": true,
+      "platform": "facebook",
+      "label": "Facebook",
+      "href": "https://www.facebook.com/gokul.g.73307"
+    }
+  ],
+  "footer": {
+    "description": "Software Engineer specializing in Full-Stack development, enterprise ERP & CRM solutions, and AI-assisted modern web applications.",
+    "links": [
+      { "order": 1, "enabled": true, "label": "About", "to": "/about", "external": false },
+      { "order": 2, "enabled": true, "label": "Services", "to": "/services", "external": false },
+      { "order": 3, "enabled": true, "label": "Projects", "to": "/projects", "external": false },
+      { "order": 4, "enabled": true, "label": "Resume", "href": "/resume.pdf", "external": true },
+      { "order": 5, "enabled": true, "label": "Contact", "to": "/contact", "external": false }
+    ],
+    "creditPrefix": "Designed & Developed by",
+    "creditAuthor": "Gokulnath T",
+    "creditSuffix": "with",
+    "socialPlatforms": ["linkedin", "github", "instagram"]
+  },
+  "loaders": {
+    "introTitle": "LOADING",
+    "introButton": "▶ Click to Begin",
+    "pageLoaderText": "Loading"
+  },
+  "scrollTopIcon": "icons/click-to-top.webp"
+}

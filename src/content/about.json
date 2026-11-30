@@ -1,0 +1,87 @@
+{
+  "sections": [
+    {
+      "order": 1,
+      "enabled": true,
+      "type": "aboutHero",
+      "data": {
+        "badge": "Hello",
+        "headingPrefix": "Building",
+        "headingHighlight": "Modern",
+        "headingMid": "Web Experiences",
+        "headingSub": "That Feel Fast, Clean & Reliable",
+        "image": "about/about-1.webp",
+        "imageAlt": "About Gokul",
+        "experienceValue": "2+ Years",
+        "experienceLabel": "Experience",
+        "stars": 5,
+        "bioLead": "Gokulnath T",
+        "bioRole": "Software Engineer · Full-Stack, Enterprise ERP & AI Apps",
+        "bioText": "Software Engineer with 2+ years of experience delivering 30+ production web and enterprise applications across Kaizen Infinities (Madurai) and Cloud Dreams (Coimbatore). Specialized in React.js, Next.js, TypeScript, Node.js, Express.js, PostgreSQL, Prisma ORM, RBAC, IoT integrations, and AI-assisted workflows.",
+        "socialTitle": "Follow Me",
+        "marqueeSkills": [
+          { "order": 1, "enabled": true, "text": "React.js & Next.js" },
+          { "order": 2, "enabled": true, "text": "TypeScript & Node.js" },
+          { "order": 3, "enabled": true, "text": "PostgreSQL & Prisma ORM" },
+          { "order": 4, "enabled": true, "text": "Enterprise ERP & CRM" },
+          { "order": 5, "enabled": true, "text": "JWT & RBAC Security" },
+          { "order": 6, "enabled": true, "text": "IoT App Integration" },
+          { "order": 7, "enabled": true, "text": "E-Commerce Platforms" },
+          { "order": 8, "enabled": true, "text": "Claude, MCP & RAG AI" },
+          { "order": 9, "enabled": true, "text": "GSAP & 3D UI Motion" },
+          { "order": 10, "enabled": true, "text": "Docker, Vercel & CI/CD" },
+          { "order": 11, "enabled": true, "text": "Technical SEO & Lighthouse" },
+          { "order": 12, "enabled": true, "text": "Git & GitHub Actions" }
+        ]
+      }
+    },
+    {
+      "order": 2,
+      "enabled": true,
+      "type": "whyChooseMain"
+    },
+    {
+      "order": 3,
+      "enabled": true,
+      "type": "aboutStats",
+      "data": {
+        "bgHeader": "Why Choose Me",
+        "heading": "Delivering Reliable, High-Quality Web Solutions",
+        "stats": [
+          {
+            "order": 1,
+            "enabled": true,
+            "icon": "BsAward",
+            "value": "2+",
+            "label": "Years of Industry Experience",
+            "variant": "small"
+          },
+          {
+            "order": 2,
+            "enabled": true,
+            "icon": "BsEmojiSmile",
+            "value": "45+",
+            "label": "Happy Clients",
+            "variant": "small"
+          },
+          {
+            "order": 3,
+            "enabled": true,
+            "icon": "BsCheck2Circle",
+            "value": "45+",
+            "label": "Projects Successfully Completed",
+            "variant": "wide"
+          },
+          {
+            "order": 4,
+            "enabled": true,
+            "icon": "BsPeopleFill",
+            "value": "12+",
+            "label": "Active & Recent Clients",
+            "variant": "highlight"
+          }
+        ]
+      }
+    }
+  ]
+}

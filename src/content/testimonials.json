@@ -1,0 +1,55 @@
+{
+  "subTitle": "Testimonials",
+  "title": "What Our Clients Say",
+  "quoteIcon": "icons/testimonial.webp",
+  "items": [
+    {
+      "order": 1,
+      "enabled": true,
+      "id": 1,
+      "text": "Gokul delivered our business website ahead of schedule with a clean, responsive layout and noticeable improvements in page speed and search visibility.",
+      "name": "Siddharth Menon",
+      "role": "Founder, Digital Commerce"
+    },
+    {
+      "order": 2,
+      "enabled": true,
+      "id": 2,
+      "text": "Working with Gokul on our React frontend was seamless. Reusable components, clear communication, and strong attention to UI details stood out.",
+      "name": "Arjun Singh",
+      "role": "Product Manager"
+    },
+    {
+      "order": 3,
+      "enabled": true,
+      "id": 3,
+      "text": "Our mobile conversion rate improved significantly after the UI/UX redesign. Every breakpoint feels intentional and effortless to navigate.",
+      "name": "Priya Sharma",
+      "role": "UX Lead"
+    },
+    {
+      "order": 4,
+      "enabled": true,
+      "id": 4,
+      "text": "Clean code structure, fast turnaround, and solid debugging skills. Gokul handled both UI polish and API integration reliably.",
+      "name": "Rohan Verma",
+      "role": "Engineering Lead"
+    },
+    {
+      "order": 5,
+      "enabled": true,
+      "id": 5,
+      "text": "From Figma wireframes to production deployment, the entire process was smooth and transparent. Our SEO audit scores jumped right after launch.",
+      "name": "Neha Kulkarni",
+      "role": "Marketing Strategist"
+    },
+    {
+      "order": 6,
+      "enabled": true,
+      "id": 6,
+      "text": "Dependable, detail-oriented, and proactive with performance optimizations. Highly recommended for modern web and product interfaces.",
+      "name": "Ritesh Shetty",
+      "role": "Operations Director"
+    }
+  ]
+}

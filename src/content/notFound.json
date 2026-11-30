@@ -1,0 +1,10 @@
+{
+  "image": "home/page-not-found.webp",
+  "imageAlt": "404 - Page Not Found",
+  "subtitle": "Page Not Found",
+  "description": "Oops! The page you are looking for doesn’t exist or has been moved.",
+  "cta": {
+    "label": "Go Back Home",
+    "to": "/"
+  }
+}

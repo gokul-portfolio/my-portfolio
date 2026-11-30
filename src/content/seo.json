@@ -1,0 +1,47 @@
+{
+  "home": {
+    "title": "Gokul Portfolio | Software Engineer & Full-Stack Developer",
+    "description": "Gokulnath T portfolio showcasing Software Engineering, Full-Stack MERN/Next.js development, Enterprise ERP/CRM, and AI-assisted applications."
+  },
+  "about": {
+    "title": "About | Gokul Portfolio – Software Engineer & Full-Stack Developer",
+    "description": "Learn more about Gokulnath T, a Software Engineer specializing in React.js, Next.js, Node.js, UI/UX design, and scalable web applications.",
+    "keywords": "Gokul, Gokulnath, About, Software Engineer, MERN Stack Developer, Full Stack Developer, Portfolio"
+  },
+  "services": {
+    "title": "Our Services | What We Offer",
+    "description": "Explore professional services including web development, React/Next.js frontend, UI/UX design, SEO optimization, and product development.",
+    "robots": "index, follow"
+  },
+  "projects": {
+    "title": "Project Portfolio | Our Work Showcase",
+    "description": "Explore completed projects, software systems, UI/UX case studies, and branding work delivered for clients.",
+    "robots": "index, follow"
+  },
+  "projectDetail": {
+    "fallbackTitle": "Project Not Found | Gokul Portfolio",
+    "fallbackDescription": "Explore Gokul's full-stack web development projects, software systems, and UI/UX design case studies.",
+    "keywords": "Gokul Projects, MERN Projects, React Projects, UI/UX Portfolio, Web App Development, Full Stack Projects"
+  },
+  "gallery": {
+    "title": "Gallery | Gokul Portfolio — Projects & UI/UX Works",
+    "description": "Browse Gokul's project gallery showcasing UI/UX designs, web applications, and branding creatives.",
+    "keywords": "Gokul Gallery, Portfolio Gallery, UI/UX Gallery, Web Design Showcase, Project Screenshots",
+    "ogTitle": "Gallery | Gokul Portfolio",
+    "ogDescription": "Explore UI/UX designs and full-stack web development project visuals by Gokul."
+  },
+  "contact": {
+    "title": "Contact | Gokul Portfolio — Software Engineer & Full-Stack Developer",
+    "description": "Get in touch with Gokulnath T for full-stack web development, UI/UX design, and scalable software applications.",
+    "keywords": "Contact Gokul, Full Stack Developer Contact, Software Engineer Contact, Hire Developer",
+    "ogTitle": "Contact | Gokul Portfolio",
+    "ogDescription": "Contact Gokul for full-stack development, UI/UX design, and modern web application projects."
+  },
+  "notFound": {
+    "title": "404 - Page Not Found | Gokul Portfolio",
+    "description": "The page you requested does not exist or may have been moved. Return to the homepage to continue exploring Gokul's portfolio.",
+    "robots": "noindex, follow",
+    "ogTitle": "404 - Page Not Found",
+    "ogDescription": "Oops! The page you're looking for doesn't exist. Go back to explore the portfolio."
+  }
+}

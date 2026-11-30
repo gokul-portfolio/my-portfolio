@@ -1,0 +1,61 @@
+{
+  "bgHeader": "Contact",
+  "heading": "Get in Touch With Me",
+  "centerImage": "home/contact-img.png",
+  "centerImageAlt": "Contact",
+  "headline": "Let's grab a coffee and discuss your next project.",
+  "description": "I'm always open to collaborating on exciting web development ideas. Whether you’re looking to build a brand-new website or improve an existing product, let’s connect and make it happen.",
+  "enquiryCta": {
+    "label": "Send Enquiry"
+  },
+  "resumeCta": {
+    "label": "Resume",
+    "href": "/resume.pdf"
+  },
+  "floatingItems": [
+    {
+      "order": 1,
+      "enabled": true,
+      "className": "item-1",
+      "delay": "0.3s",
+      "animation": "animate__fadeInLeft",
+      "icon": "MdEmail",
+      "label": "Email Support",
+      "href": "mailto:gokulnath2k24@gmail.com",
+      "external": false
+    },
+    {
+      "order": 2,
+      "enabled": true,
+      "className": "item-2",
+      "delay": "0.4s",
+      "animation": "animate__fadeInLeft",
+      "icon": "MdPhoneInTalk",
+      "label": "Call Assistance",
+      "href": "tel:+917339114903",
+      "external": false
+    },
+    {
+      "order": 3,
+      "enabled": true,
+      "className": "item-3",
+      "delay": "0.5s",
+      "animation": "animate__fadeInRight",
+      "icon": "BsGithub",
+      "label": "GitHub",
+      "href": "https://github.com/gokul-portfolio",
+      "external": true
+    },
+    {
+      "order": 4,
+      "enabled": true,
+      "className": "item-4",
+      "delay": "0.6s",
+      "animation": "animate__fadeInRight",
+      "icon": "MdWhatsapp",
+      "label": "WhatsApp Help",
+      "href": "https://wa.me/917339114903",
+      "external": true
+    }
+  ]
+}
